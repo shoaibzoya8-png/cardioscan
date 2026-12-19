@@ -6,14 +6,6 @@ Semester project — Web Engineering & AI.
 
 > For research and education only — not a medical device.
 
-## Group members
-
-| Name | Roll number | Main part |
-|---|---|---|
-| `[Member 1]` | `[Roll no.]` | |
-| `[Member 2]` | `[Roll no.]` | |
-| `[Member 3]` | `[Roll no.]` | |
-
 ## Problem
 
 Classify a single ECG heartbeat (187 samples at 125 Hz) into one of five AAMI classes:
@@ -165,8 +157,6 @@ Failed logins always return the same generic message.
 | CORS only for the frontend, secrets in `.env` | `main.py`, `.gitignore` | API-tested |
 | Optional: refresh tokens | — | not implemented |
 
-**To do by the group before submission:** fill in the member table, train on the real Kaggle data and add your **final metrics + 3 screenshots**
-(`docs/screenshots/`), get the topic approved by the instructor, write the report (justify the rendering choices, acknowledge sources below).
 
 ## Acknowledgements
 - Dataset: *ECG Heartbeat Categorization Dataset* by Shayan Fazeli (Kaggle), derived from the **MIT-BIH Arrhythmia Database** (Moody & Mark, 2001; PhysioNet).
@@ -174,4 +164,14 @@ Failed logins always return the same generic message.
 - **AI assistance:** parts of this code were written with the help of an AI assistant (Claude). Every group member must be able to explain all of it — see `docs/VIVA_NOTES.md`.
 
 ## Screenshots
-_Add your three final screenshots here (see `docs/screenshots/README.md`)._
+
+### Dashboard
+<img width="900"  alt="Dashboard" src="https://github.com/user-attachments/assets/23e87387-c444-4e26-b0d8-6e7e6cc3fc49" />
+
+### Model metrics (accuracy 95.27%, macro F1 84.2%)
+<img width="900" alt="Metrics" src="https://github.com/user-attachments/assets/14621b70-7162-47ab-8890-550c98f2c842" />
+
+### Admin
+<img width="900" alt="Admin" src="https://github.com/user-attachments/assets/489c738d-9630-4d73-bccb-7e19d5e729d2" />
+
+
