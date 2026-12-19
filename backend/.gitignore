@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# big / generated files - recreate with the README steps
+artifacts/*.joblib
+artifacts/*.json
+artifacts/*.csv
+data/raw/*.csv
+data/demo/
