@@ -166,12 +166,12 @@ Failed logins always return the same generic message.
 ## Screenshots
 
 ### Dashboard
-<img width="800"  alt="Dashboard" src="https://github.com/user-attachments/assets/23e87387-c444-4e26-b0d8-6e7e6cc3fc49" />
+<img width="500"  alt="Dashboard" src="https://github.com/user-attachments/assets/23e87387-c444-4e26-b0d8-6e7e6cc3fc49" />
 
 ### Model metrics (accuracy 95.27%, macro F1 84.2%)
-<img width="800" alt="Metrics" src="https://github.com/user-attachments/assets/14621b70-7162-47ab-8890-550c98f2c842" />
+<img width="500" alt="Metrics" src="https://github.com/user-attachments/assets/14621b70-7162-47ab-8890-550c98f2c842" />
 
 ### Admin
-<img width="800" alt="Admin" src="https://github.com/user-attachments/assets/489c738d-9630-4d73-bccb-7e19d5e729d2" />
+<img width="500" alt="Admin" src="https://github.com/user-attachments/assets/489c738d-9630-4d73-bccb-7e19d5e729d2" />
 
 
